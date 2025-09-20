@@ -1,0 +1,31 @@
+.layout-container {
+  height: 100vh;
+}
+
+.sidenav {
+  width: 240px;
+  transition: width 0.3s ease;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.15);
+  border-radius: 0px;
+  // background-color: #304156;
+  color: #fff;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  margin-left: 8px;
+}
+
+.content {
+  padding: 16px;
+}
+
+.nested-list {
+  padding-left: 16px;
+}

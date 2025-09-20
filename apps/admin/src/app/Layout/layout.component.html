@@ -1,0 +1,33 @@
+<mat-sidenav-container class="layout-container">
+  <!-- Sidebar -->
+  <mat-sidenav
+    #sidenav
+    [mode]="isMobile ? 'over' : 'side'"
+    [(opened)]="opened"
+    class="sidenav"
+    [fixedInViewport]="isMobile"
+  >
+    <span class="title">Admin 管理系统</span>
+    <mat-nav-list>
+      @for(item of menuItems;track item.title){
+      <app-menu-item [menuItem]="item" [level]="0"></app-menu-item>
+      }
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <!-- Main Content -->
+  <mat-sidenav-content>
+    <!-- Header -->
+    <mat-toolbar color="primary" class="toolbar">
+      <button mat-icon-button (click)="toggleSidenav()">
+        <mat-icon>menu</mat-icon>
+      </button>
+    </mat-toolbar>
+
+    <!-- Page Content -->
+    <div class="content">
+      <button matButton="elevated">Basic</button>
+      <button matButton="elevated" disabled>Disabled</button>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>
