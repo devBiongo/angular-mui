@@ -34,6 +34,7 @@ export class LayoutComponent implements OnInit {
       });
   }
 
+  
   toggleSidenav() {
     this.opened = !this.opened;
   }
